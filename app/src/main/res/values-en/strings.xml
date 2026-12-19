@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English. Keys must match values/strings.xml (Portuguese, the default). -->
+<resources>
+    <string name="app_name">TexturaUV</string>
+
+    <string name="action_open">Open model</string>
+    <string name="action_export">Export PNG</string>
+    <string name="action_help">How to use</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_close">Close</string>
+
+    <string name="tool_paint">Paint</string>
+    <string name="tool_erase">Eraser</string>
+    <string name="tool_navigate">Move</string>
+    <string name="tool_color">Color</string>
+    <string name="tool_brush">Brush</string>
+    <string name="tool_symmetry">Mirror</string>
+    <string name="tool_view">View</string>
+    <string name="tip_paint">Paint on the model with 1 finger.</string>
+    <string name="tip_erase">Erases paint, leaving the texture transparent.</string>
+    <string name="tip_navigate">Rotates the model with 1 finger (no painting).</string>
+    <string name="tip_color">Pick the paint color.</string>
+    <string name="tip_brush">Brush size, opacity and hardness.</string>
+    <string name="tip_symmetry">Paint both sides of the model at once.</string>
+    <string name="tip_view">Camera, lighting and preset views.</string>
+
+    <string name="empty_title">No model open</string>
+    <string name="empty_body">Open a 3D model in OBJ format to start painting.</string>
+    <string name="empty_button">Open OBJ model</string>
+    <string name="loading">Loading model…</string>
+    <string name="loaded_info">%1$d triangles · %2$d px texture</string>
+    <string name="uv_generated_notice">This model has no UVs. I used a temporary cube mapping. The UV editor arrives in Phase 3.</string>
+
+    <string name="res_title">Texture size</string>
+    <string name="res_body">Bigger means more detail — and more memory. When in doubt, pick 1024.</string>
+    <string name="res_512">512 × 512 (light)</string>
+    <string name="res_1024">1024 × 1024 (recommended)</string>
+    <string name="res_2048">2048 × 2048 (detailed)</string>
+    <string name="res_4096">4096 × 4096 (very heavy)</string>
+    <string name="res_4096_warn">Warning: uses about 250 MB of memory and may crash on entry-level devices.</string>
+    <string name="res_confirm">Open</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+
+    <string name="err_invalid">I could not read that file. Is it a valid OBJ?</string>
+    <string name="err_no_tris">The model has no usable faces (triangles).</string>
+    <string name="err_too_big">Model too large (limit: %1$d thousand triangles).</string>
+    <string name="err_memory">Not enough memory to open this model. Try a smaller model or a smaller texture.</string>
+    <string name="err_read">I could not read the chosen file.</string>
+    <string name="err_file_too_big">File too large (limit: %1$d MB).</string>
+    <string name="export_ok">Texture saved.</string>
+    <string name="export_fail">The texture could not be saved.</string>
+    <string name="export_no_model">Open a model before exporting.</string>
+
+    <string name="brush_size">Size: %1$d px</string>
+    <string name="brush_opacity">Opacity: %1$d%%</string>
+    <string name="brush_hardness">Hardness: %1$d%%</string>
+
+    <string name="view_lighting">Lighting</string>
+    <string name="view_lit">Lit</string>
+    <string name="view_flat">Texture only</string>
+    <string name="view_pixel">Pixel perfect (no texture smoothing)</string>
+    <string name="view_presets">Views</string>
+    <string name="view_front">Front</string>
+    <string name="view_back">Back</string>
+    <string name="view_right">Right</string>
+    <string name="view_left">Left</string>
+    <string name="view_top">Top</string>
+    <string name="view_bottom">Bottom</string>
+    <string name="view_frame">Frame model</string>
+    <string name="clear_texture">Clear texture</string>
+    <string name="clear_confirm_title">Clear all paint?</string>
+    <string name="clear_confirm_body">This erases everything you painted. There is no undo yet (coming in Phase 2).</string>
+
+    <string name="sym_x">Mirror X (left ↔ right)</string>
+    <string name="sym_y">Mirror Y (up ↔ down)</string>
+    <string name="sym_z">Mirror Z (front ↔ back)</string>
+    <string name="sym_show">Show symmetry plane</string>
+    <string name="sym_origin">Plane position (%1$s)</string>
+    <string name="sym_hint">Paints the opposite side automatically, even if the UV is not symmetric.</string>
+
+    <string name="color_hex">Hex code</string>
+    <string name="color_palette">Palette</string>
+    <string name="color_history">Recent</string>
+    <string name="color_h">Hue</string>
+    <string name="color_s">Saturation</string>
+    <string name="color_v">Brightness</string>
+    <string name="color_r">Red</string>
+    <string name="color_g">Green</string>
+    <string name="color_b">Blue</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="mode_advanced">Advanced mode</string>
+    <string name="mode_hint">Shows more controls: brush hardness, mirror plane position and pixel perfect.</string>
+
+    <string name="tutorial_title">How to use</string>
+    <string name="tutorial_1">1. Open an OBJ model and choose the texture size.</string>
+    <string name="tutorial_2">2. Paint with 1 finger, right on the model. Change color and size with the buttons below.</string>
+    <string name="tutorial_3">3. Use 2 fingers to rotate (drag) and zoom (pinch). Use 3 fingers to pan. Or tap Move to rotate with 1 finger.</string>
+    <string name="tutorial_4">4. Turn on Mirror to paint both sides at once.</string>
+    <string name="tutorial_5">5. Tap Export PNG to save the texture.</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_done">Got it</string>
+</resources>

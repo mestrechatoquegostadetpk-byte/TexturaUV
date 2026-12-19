@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Português (idioma padrão). A versão em inglês está em values-en/strings.xml. -->
+<resources>
+    <string name="app_name">TexturaUV</string>
+
+    <!-- Barra superior -->
+    <string name="action_open">Abrir modelo</string>
+    <string name="action_export">Exportar PNG</string>
+    <string name="action_help">Como usar</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="action_close">Fechar</string>
+
+    <!-- Ferramentas -->
+    <string name="tool_paint">Pintar</string>
+    <string name="tool_erase">Borracha</string>
+    <string name="tool_navigate">Mover</string>
+    <string name="tool_color">Cor</string>
+    <string name="tool_brush">Pincel</string>
+    <string name="tool_symmetry">Espelho</string>
+    <string name="tool_view">Vista</string>
+    <string name="tip_paint">Pinta no modelo com 1 dedo.</string>
+    <string name="tip_erase">Apaga a tinta, deixando a textura transparente.</string>
+    <string name="tip_navigate">Gira o modelo com 1 dedo (sem pintar).</string>
+    <string name="tip_color">Escolhe a cor da tinta.</string>
+    <string name="tip_brush">Tamanho, opacidade e dureza do pincel.</string>
+    <string name="tip_symmetry">Pinta os dois lados do modelo ao mesmo tempo.</string>
+    <string name="tip_view">Câmera, iluminação e vistas prontas.</string>
+
+    <!-- Tela vazia / carregamento -->
+    <string name="empty_title">Nenhum modelo aberto</string>
+    <string name="empty_body">Abra um modelo 3D no formato OBJ para começar a pintar.</string>
+    <string name="empty_button">Abrir modelo OBJ</string>
+    <string name="loading">Carregando modelo…</string>
+    <string name="loaded_info">%1$d triângulos · textura %2$d px</string>
+    <string name="uv_generated_notice">Este modelo não tem UV. Usei um mapeamento provisório (cubo). O editor de UV chega na Fase 3.</string>
+
+    <!-- Tamanho da textura -->
+    <string name="res_title">Tamanho da textura</string>
+    <string name="res_body">Quanto maior, mais detalhe — e mais memória. Na dúvida, escolha 1024.</string>
+    <string name="res_512">512 × 512 (leve)</string>
+    <string name="res_1024">1024 × 1024 (recomendado)</string>
+    <string name="res_2048">2048 × 2048 (detalhado)</string>
+    <string name="res_4096">4096 × 4096 (muito pesado)</string>
+    <string name="res_4096_warn">Atenção: usa cerca de 250 MB de memória e pode travar em aparelhos básicos.</string>
+    <string name="res_confirm">Abrir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+
+    <!-- Erros e avisos -->
+    <string name="err_invalid">Não consegui ler esse arquivo. Ele é um OBJ válido?</string>
+    <string name="err_no_tris">O modelo não tem faces (triângulos) utilizáveis.</string>
+    <string name="err_too_big">Modelo grande demais (limite: %1$d mil triângulos).</string>
+    <string name="err_memory">Faltou memória para abrir esse modelo. Tente um modelo menor ou uma textura menor.</string>
+    <string name="err_read">Não consegui ler o arquivo escolhido.</string>
+    <string name="err_file_too_big">Arquivo grande demais (limite: %1$d MB).</string>
+    <string name="export_ok">Textura salva.</string>
+    <string name="export_fail">Não foi possível salvar a textura.</string>
+    <string name="export_no_model">Abra um modelo antes de exportar.</string>
+
+    <!-- Painel do pincel -->
+    <string name="brush_size">Tamanho: %1$d px</string>
+    <string name="brush_opacity">Opacidade: %1$d%%</string>
+    <string name="brush_hardness">Dureza: %1$d%%</string>
+
+    <!-- Painel de vista -->
+    <string name="view_lighting">Iluminação</string>
+    <string name="view_lit">Com luz</string>
+    <string name="view_flat">Só textura</string>
+    <string name="view_pixel">Pixel perfeito (sem suavizar a textura)</string>
+    <string name="view_presets">Vistas</string>
+    <string name="view_front">Frente</string>
+    <string name="view_back">Trás</string>
+    <string name="view_right">Direita</string>
+    <string name="view_left">Esquerda</string>
+    <string name="view_top">Topo</string>
+    <string name="view_bottom">Base</string>
+    <string name="view_frame">Enquadrar modelo</string>
+    <string name="clear_texture">Limpar textura</string>
+    <string name="clear_confirm_title">Limpar toda a pintura?</string>
+    <string name="clear_confirm_body">Isso apaga tudo o que foi pintado. Ainda não existe desfazer (chega na Fase 2).</string>
+
+    <!-- Painel de simetria -->
+    <string name="sym_x">Espelho X (esquerda ↔ direita)</string>
+    <string name="sym_y">Espelho Y (cima ↔ baixo)</string>
+    <string name="sym_z">Espelho Z (frente ↔ trás)</string>
+    <string name="sym_show">Mostrar plano de simetria</string>
+    <string name="sym_origin">Posição do plano (%1$s)</string>
+    <string name="sym_hint">Pinta o lado oposto automaticamente, mesmo que a UV não seja simétrica.</string>
+
+    <!-- Seletor de cor -->
+    <string name="color_hex">Código hex</string>
+    <string name="color_palette">Paleta</string>
+    <string name="color_history">Recentes</string>
+    <string name="color_h">Matiz</string>
+    <string name="color_s">Saturação</string>
+    <string name="color_v">Brilho</string>
+    <string name="color_r">Vermelho</string>
+    <string name="color_g">Verde</string>
+    <string name="color_b">Azul</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="mode_advanced">Modo avançado</string>
+    <string name="mode_hint">Mostra mais controles: dureza do pincel, posição do plano de espelho e pixel perfeito.</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_title">Como usar</string>
+    <string name="tutorial_1">1. Abra um modelo OBJ e escolha o tamanho da textura.</string>
+    <string name="tutorial_2">2. Pinte com 1 dedo, direto no modelo. Troque a cor e o tamanho nos botões de baixo.</string>
+    <string name="tutorial_3">3. Use 2 dedos para girar (arraste) e dar zoom (aperte ou abra). Use 3 dedos para mover. Ou toque em Mover para girar com 1 dedo.</string>
+    <string name="tutorial_4">4. Ligue o Espelho para pintar os dois lados ao mesmo tempo.</string>
+    <string name="tutorial_5">5. Toque em Exportar PNG para salvar a textura.</string>
+    <string name="tutorial_next">Próximo</string>
+    <string name="tutorial_done">Entendi</string>
+</resources>
